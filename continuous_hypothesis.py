@@ -15,13 +15,12 @@ def check_continuity(name, f):
     except AssertionError as e:
         print(f"{name:12s}: FAILED {getattr(e, '__notes__', '')}")
 
-c = math.sqrt(2)
 
 cases = {
-    "x^2 + 1":     lambda x: x**2 + 1,
-    "step at 0":   lambda x: 0.0 if x < 0 else 1.0,
-    "step at c":   lambda x: 0.0 if x < c else 1.0,
-    "1e9 * x":     lambda x: 1e9 * x,
+    "x^2 + 1": lambda x: x**2 + 1,
+    "step at 0": lambda x: 0.0 if x < 0 else 1.0,
+    "step at math.sqrt(2)": lambda x: 0.0 if x < math.sqrt(2) else 1.0,
+    "1e9 * x": lambda x: 1e9 * x,
 }
 
 for name, f in cases.items():
