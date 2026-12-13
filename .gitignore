@@ -1,0 +1,9 @@
+# Lean build files
+.lake/
+
+# macOS and editor files
+.DS_Store
+.idea/
+
+# Jupyter backups
+.ipynb_checkpoints/
