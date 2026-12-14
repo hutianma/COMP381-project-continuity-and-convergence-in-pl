@@ -7,3 +7,5 @@
 
 # Jupyter backups
 .ipynb_checkpoints/
+.hypothesis/
+*.sage.py
